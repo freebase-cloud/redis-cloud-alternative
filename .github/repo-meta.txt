@@ -1,0 +1,19 @@
+# GitHub repo metadata for freebase-cloud/redis-cloud-alternative
+
+DESCRIPTION (About field / Google title tag):
+Redis Cloud alternative — free Redis 7 instances with the standard RESP protocol, compared honestly
+
+HOMEPAGE:
+https://freebase.cloud
+
+TOPICS (10):
+redis
+redis-cloud
+redis-enterprise
+alternative
+free
+free-database
+key-value
+cache
+dbaas
+comparison
